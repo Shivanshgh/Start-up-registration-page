@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TALLY | STARTUP INDEX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Navbar -->
+    <header class="navbar">
+        <div class="brand">
+            <span class="brand-title">TALLY</span>
+            <span class="brand-sub">STARTUP INDEX</span>
+        </div>
+        <a href="https://forms.gle/Q2gKidpCyLtTz7De9" target="_blank" rel="noopener noreferrer" class="nav-submit-btn">SUBMIT +</a>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <span class="section-code">(A) — THE DIRECTORY</span>
+            <h1 class="hero-title">A living index of<br>builders worth finding.</h1>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <span class="control-label">SEARCH THE SHELF</span>
+            <div class="search-row">
+                <input type="text" id="searchInput" placeholder="Type a name, tool, or tag...">
+                <span class="counter-text"><span id="activeCount">8</span> of 8 entries · updated weekly</span>
+            </div>
+        </section>
+
+        <!-- Sticky Filter Bar -->
+        <div class="filter-bar-container">
+            <div class="filter-bar">
+                <span class="filter-label">FILTER</span>
+                <button class="filter-pill active" data-filter="all">All</button>
+                <button class="filter-pill" data-filter="Dev tools">Dev tools</button>
+                <button class="filter-pill" data-filter="Fintech">Fintech</button>
+                <button class="filter-pill" data-filter="AI">AI</button>
+                <button class="filter-pill" data-filter="Climate">Climate</button>
+                <button class="filter-pill" data-filter="Bio / Health">Bio / Health</button>
+            </div>
+        </div>
+
+        <!-- Startups Grid -->
+        <section class="grid-section">
+            <div class="grid" id="startupGrid">
+
+                <!-- Card 01 -->
+                <div class="card" data-name="Ferrostack" data-category="Dev tools" data-desc="Type-safe schema migrations that run as a single deploy.">
+                    <div class="card-top">
+                        <div class="card-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <span class="card-num">NO. 01</span>
+                    </div>
+                    <div class="card-title-row">
+                        <h2 class="card-name">Ferrostack</h2>
+                        <span class="card-tag">DEV TOOLS</span>
+                    </div>
+                    <p class="card-desc">Type-safe schema migrations that run as a single deploy.</p>
+                    <a href="https://krevora.dexrox.xyz/" target="_blank" class="card-link">VISIT SITE →</a>
+                </div>
+
+                <!-- Card 02 -->
+                <div class="card" data-name="Loomed" data-category="Fintech" data-desc="Treasury automation for seed-stage teams that outgrew spreadsheets.">
+                    <div class="card-top">
+                        <div class="card-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                        </div>
+                        <span class="card-num">NO. 02</span>
+                    </div>
+                    <div class="card-title-row">
+                        <h2 class="card-name">Loomed</h2>
+                        <span class="card-tag">FINTECH</span>
+                    </div>
+                    <p class="card-desc">Treasury automation for seed-stage teams that outgrew spreadsheets.</p>
+                    <a href="https://krevora.dexrox.xyz/" target="_blank" class="card-link">VISIT SITE →</a>
+                </div>
+
+                <!-- Card 03 -->
+                <div class="card" data-name="Quanta Loop" data-category="AI" data-desc="On-device inference for latency-critical product decisions.">
+                    <div class="card-top">
+                        <div class="card-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg>
+                        </div>
+                        <span class="card-num">NO. 03</span>
+                    </div>
+                    <div class="card-title-row">
+                        <h2 class="card-name">Quanta Loop</h2>
+                        <span class="card-tag">AI</span>
+                    </div>
+                    <p class="card-desc">On-device inference for latency-critical product decisions.</p>
+                    <a href="https://krevora.dexrox.xyz/" target="_blank" class="card-link">VISIT SITE →</a>
+                </div>
+
+                <!-- Card 04 -->
+                <div class="card" data-name="Meridian Grid" data-category="Climate" data-desc="Carbon accounting that plugs into your existing ops stack.">
+                    <div class="card-top">
+                        <div class="card-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <span class="card-num">NO. 04</span>
+                    </div>
+                    <div class="card-title-row">
+                        <h2 class="card-name">Meridian Grid</h2>
+                        <span class="card-tag">CLIMATE</span>
+                    </div>
+                    <p class="card-desc">Carbon accounting that plugs into your existing ops stack.</p>
+                    <a href="https://krevora.dexrox.xyz/" target="_blank" class="card-link">VISIT SITE →</a>
+                </div>
+
+                <!-- Card 05 -->
+                <div class="card" data-name="Corvid Pay" data-category="Fintech" data-desc="Payouts for marketplaces without the settlement headaches.">
+                    <div class="card-top">
+                        <div class="card-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                        </div>
+                        <span class="card-num">NO. 05</span>
+                    </div>
+                    <div class="card-title-row">
+                        <h2 class="card-name">Corvid Pay</h2>
+                        <span class="card-tag">FINTECH</span>
+                    </div>
+                    <p class="card-desc">Payouts for marketplaces without the settlement headaches.</p>
+                    <a href="https://krevora.dexrox.xyz/" target="_blank" class="card-link">VISIT SITE →</a>
+                </div>
+
+                <!-- Card 06 -->
+                <div class="card" data-name="Halcyon CI" data-category="Dev tools" data-desc="Zero-config pipelines that scale with your repo, not your bill.">
+                    <div class="card-top">
+                        <div class="card-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+                        </div>
+                        <span class="card-num">NO. 06</span>
+                    </div>
+                    <div class="card-title-row">
+                        <h2 class="card-name">Halcyon CI</h2>
+                        <span class="card-tag">DEV TOOLS</span>
+                    </div>
+                    <p class="card-desc">Zero-config pipelines that scale with your repo, not your bill.</p>
+                    <a href="https://krevora.dexrox.xyz/" target="_blank" class="card-link">VISIT SITE →</a>
+                </div>
+
+                <!-- Card 07 -->
+                <div class="card" data-name="Verdant OS" data-category="Climate" data-desc="Grid orchestration for distributed renewable fleets.">
+                    <div class="card-top">
+                        <div class="card-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        </div>
+                        <span class="card-num">NO. 07</span>
+                    </div>
+                    <div class="card-title-row">
+                        <h2 class="card-name">Verdant OS</h2>
+                        <span class="card-tag">CLIMATE</span>
+                    </div>
+                    <p class="card-desc">Grid orchestration for distributed renewable fleets.</p>
+                    <a href="https://krevora.dexrox.xyz/" target="_blank" class="card-link">VISIT SITE →</a>
+                </div>
+
+                <!-- Card 08 -->
+                <div class="card" data-name="Sable Bio" data-category="Bio / Health" data-desc="Continuous diagnostics that read like a lab report, not an alert.">
+                    <div class="card-top">
+                        <div class="card-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                        </div>
+                        <span class="card-num">NO. 08</span>
+                    </div>
+                    <div class="card-title-row">
+                        <h2 class="card-name">Sable Bio</h2>
+                        <span class="card-tag">BIO / HEALTH</span>
+                    </div>
+                    <p class="card-desc">Continuous diagnostics that read like a lab report, not an alert.</p>
+                    <a href="https://krevora.dexrox.xyz/" target="_blank" class="card-link">VISIT SITE →</a>
+                </div>
+
+            </div>
+            <div class="no-results" id="noResults">No entries found.</div>
+        </section>
+    </main>
+
+    <!-- Bottom Submission Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-text">
+                <span class="section-code">(B) — ADD YOUR CARD</span>
+                <h2 class="footer-title">Building something<br>real? Put it<br>on the shelf.</h2>
+                <p class="footer-desc">Twenty seconds, no pitch deck. Tell us what it does and where it lives and we'll file it.</p>
+            </div>
+            <div class="footer-action">
+                <a href="https://forms.gle/Q2gKidpCyLtTz7De9" target="_blank" rel="noopener noreferrer" class="footer-submit-btn">
+                    SUBMIT YOUR STARTUP →
+                </a>
+                <span class="form-caption">OPENS A GOOGLE FORM</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
